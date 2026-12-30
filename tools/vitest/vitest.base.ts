@@ -16,7 +16,13 @@ export const baseVitestConfig = defineConfig({
         '**/*.spec.ts',
         '**/test/**',
         '**/tests/**'
-      ]
+      ],
+      thresholds: {
+        lines: 90,
+        functions: 90,
+        branches: 90,
+        statements: 90,
+      }
     },
     include: ['src/**/*.{test,spec}.ts', 'test/**/*.{test,spec}.ts', 'tests/**/*.{test,spec}.ts'],
     testTimeout: 10000
