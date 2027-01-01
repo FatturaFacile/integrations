@@ -54,11 +54,9 @@ pnpm run build        # build all packages with Turborepo
 pnpm run scaffold <category> <name> "<description>" <tier>
 ```
 
-The `Dockerfile` and `docker-compose.yml` expect an `apps/playground` application and WireMock files that are not in the repository yet, so they do not build today.
-
 ## Configuration
 
-The repository itself needs no configuration. Connectors receive their settings (platform credentials, webhook secrets) at runtime through the framework configuration and the secret manager; no environment file is required. The compose file references `NODE_ENV`, `PORT` and `REDIS_URL` for the planned playground.
+The repository itself needs no configuration. Connectors receive their settings (platform credentials, webhook secrets) at runtime through the framework configuration and the secret manager; no environment file is required.
 
 ## Testing and linting
 

@@ -39,20 +39,3 @@ updates:
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"]
-
-  # Docker base images: one grouped PR per week
-  - package-ecosystem: "docker"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-      day: "monday"
-      time: "08:00"
-      timezone: "Europe/Rome"
-    open-pull-requests-limit: 2
-    assignees:
-      - "aledv"
-      - "davide-nava"
-    groups:
-      docker:
-        patterns:
-          - "*"
